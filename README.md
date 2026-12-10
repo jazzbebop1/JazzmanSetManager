@@ -1,0 +1,2 @@
+# JazzmanSetManager
+Music organizer
